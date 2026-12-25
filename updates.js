@@ -3,12 +3,19 @@ window.UPDATE_LOG = {
   alert: '⚠️ 遇到意外情况，请加站主QQ 3906951201 反馈问题，或在 GitHub 提交 Issue',
 
   list: [
+     {
+       
+      author: '南浦Xi',
+      version: '2.7',
+      date: '2026/12/25',
+      content: '关闭了文件库，增加了南浦RMP项目。'
+    },
     {
        
       author: '南浦Xi',
       version: '2.6.4',
       date: '2026/12/11',
-      content: '以后nanpuxi.github.io为测试版，正式版为nanpuxi.top，nanpuxi.github.io会不定期更新。'
+      content: '以后c.nanpuxi.top为测试版，正式版为nanpuxi.top，会不定期更新。'
     },
      {
        

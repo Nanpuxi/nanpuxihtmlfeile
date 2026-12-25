@@ -249,8 +249,15 @@ font-size: 21px;
 color: var(--text-soft);
 font-size: 15px;
 }
-#birthdayDialog button {
+#birthdayDialog .birthday-dialog-actions {
+display: flex;
+justify-content: center;
+gap: 10px;
 margin-top: 20px;
+}
+#birthdayDialog .birthday-dialog-actions button,
+#birthdayDialog .birthday-dialog-actions a {
+min-width: 96px;
 padding: 9px 24px;
 border: 0;
 border-radius: 999px;
@@ -259,8 +266,18 @@ color: #fff;
 font: inherit;
 font-weight: 700;
 cursor: pointer;
+text-decoration: none;
 }
-#birthdayDialog button:hover {
+#birthdayDialog .birthday-dialog-actions #closeBirthdayDialog {
+border: 1px solid #e88b36;
+background: transparent;
+color: #e88b36;
+}
+#birthdayDialog .birthday-dialog-actions #closeBirthdayDialog:hover {
+background: rgba(232, 139, 54, 0.08);
+}
+#birthdayDialog .birthday-dialog-actions button:hover,
+#birthdayDialog .birthday-dialog-actions a:hover {
 background: #d9771d;
 }
 .tags {
@@ -620,14 +637,16 @@ background: rgba(255,255,255,0.04);
 
 <dialog id="birthdayDialog" aria-labelledby="birthdayDialogTitle">
 <span class="birthday-dialog-icon" aria-hidden="true">🎂</span>
-<h2 id="birthdayDialogTitle">快去祝UP生日快乐</h2>
-<p>12月12日是UP主南浦Xi的生日！</p>
-<button type="button" id="closeBirthdayDialog">知道啦</button>
+<h2 id="birthdayDialogTitle">up做网站也很辛苦，赞助一下吧</h2>
+<div class="birthday-dialog-actions">
+<button type="button" id="closeBirthdayDialog">下次一定</button>
+<a href="/sponsor.html" class="birthday-dialog-sponsor">去赞助</a>
+</div>
 </dialog>
 
 <!-- 导航栏 -->
 <nav class="nav">
-<a href="/" class="nav-brand">2.6.6</a>
+<a href="/" class="nav-brand">2.7</a>
 <div class="nav-links">
 <a href="#about" class="nav-anchor">关于我</a>
 <a href="sponsor.html" class="nav-anchor">赞助</a>
@@ -642,10 +661,9 @@ background: rgba(255,255,255,0.04);
 <main class="container">
 <!-- Hero -->
 <h1 class="hero-title">南浦Xi</h1>
-<p class="hero-sub"><span style="color: #ffd700;">测试版</span></p>
-<div class="birthday-banner">
-<span class="birthday-icon">🎂</span>
-<span>12月12日是UP主南浦Xi的生日！</span>
+<p class="hero-sub"><span style="color: #90d245;"></span>欢迎来到我的主页</span></p>
+
+
 </div>
 <div class="tags">
 <span class="tag">3C成员</span>
@@ -664,8 +682,17 @@ background: rgba(255,255,255,0.04);
 <span class="card-title">AARC</span>
 </div>
 <p class="card-desc">帮Au宣传</p>
+
+<div class="card-grid">
+<a href="https://rmp.nanpuxi.top" target="_blank" rel="noopener" class="card">
+<div class="card-header">
+<span class="card-icon">🔗</span>
+<span class="card-title">南浦RMP</span>
+</div>
+<p class="card-desc">好用没会员</p>
 </a>
-<div class="card card-disabled" aria-disabled="true" title="文件库已关闭">
+
+="card card-disabled" aria-disabled="true" title="文件库已关闭">
 <div class="card-header">
 <span class="card-icon">📁</span>
 <span class="card-title">文件库</span>
@@ -743,7 +770,7 @@ background: rgba(255,255,255,0.04);
 <span class="card-title">我的东璨主页</span>
 <span class="card-badge card-badge-new">啦啦啦</span>
 </div>
-<p class="card-desc">labubu</p>
+<p class="card-desc">lakuku</p>
 </a>
 
 <a href="https://www.tharmcthay.com/#/u/%E5%8D%97%E6%B5%A6Xi" target="_blank" rel="noopener" class="card">
